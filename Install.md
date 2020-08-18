@@ -1,3 +1,5 @@
+
+***
 # How to install and execute the e3
 [Video](https://youtu.be/49gi-J4xEvo)
 
@@ -10,18 +12,27 @@
 On your shell where you can run python do these:
 
 1. Create a virtual environment 
-` virtualenv e3 
+` 
+virtualenv e3 
 `
 2. Source into the virtual environment
-`source e3/bin/activate` 
+`
+source e3/bin/activate` 
 
 3. Install ecube
-`pip install epiphani-ecube`
+`
+pip install epiphani-ecube`
 
-4. Create & Run a connector for this endpoint
-`e3 runcli --name pawanLaptop`
+4. Create & Run a connector for this endpoint. You have to configure the settings in ~/.e3.ini, check e3 --help
+`
+e3 runcli --name pawanLaptop`
 
 ## Now you can login to https://alpha.epiphani.ai and create your playbook.
 
 Follow this video:
 [Install & Run e3 with epiphani playbooks](https://youtu.be/49gi-J4xEvo)
+***
+
+***
+
+***

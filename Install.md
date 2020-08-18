@@ -16,6 +16,7 @@ On your shell where you can run python do these:
 ` 
 virtualenv e3 
 `
+
 2. Source into the virtual environment
 
 `
@@ -33,8 +34,7 @@ pip install epiphani-ecube`
 username = <epiphani username>
 password = <epiphani password> 
 `
-
-4. Create & Run a connector for this endpoint. 
+5. Create & Run a connector for this endpoint. 
 `
 e3 runcli --name pawanLaptop`
 

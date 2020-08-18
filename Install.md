@@ -30,11 +30,11 @@ pip install epiphani-ecube`
 4. Setup config edit ~/.e3.ini and put the following:
 
 `
-[DEFAULT]
+[DEFAULT]`
 
-username = <epiphani username>
+`username = <epiphani username>`
 
-password = <epiphani password>
+`password = <epiphani password>
 `
 
 5. Create & Run a connector for this endpoint. 

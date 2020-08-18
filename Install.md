@@ -12,18 +12,29 @@
 On your shell where you can run python do these:
 
 1. Create a virtual environment 
+
 ` 
 virtualenv e3 
 `
 2. Source into the virtual environment
+
 `
 source e3/bin/activate` 
 
 3. Install ecube
+
 `
 pip install epiphani-ecube`
 
-4. Create & Run a connector for this endpoint. You have to configure the settings in ~/.e3.ini, check e3 --help
+4 Setup config edit ~/.e3.ini and put the following:
+
+`
+[DEFAULT]
+username = <epiphani username>
+password = <epiphani password> 
+`
+
+4. Create & Run a connector for this endpoint. 
 `
 e3 runcli --name pawanLaptop`
 

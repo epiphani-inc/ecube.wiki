@@ -27,7 +27,7 @@ source e3/bin/activate`
 `
 pip install epiphani-ecube`
 
-4 Setup config edit ~/.e3.ini and put the following:
+4. Setup config edit ~/.e3.ini and put the following:
 
 `
 [DEFAULT]

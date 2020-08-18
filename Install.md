@@ -15,8 +15,11 @@ On your shell where you can run python do these:
 2. Source into the virtual environment
 `source e3/bin/activate` 
 
-3. Create & Run a connector for this endpoint
+3. Install ecube
 `pip install epiphani-ecube`
+
+4. Create & Run a connector for this endpoint
+`e3 runcli --name pawanLaptop`
 
 ## Now you can login to https://alpha.epiphani.ai and create your playbook.
 

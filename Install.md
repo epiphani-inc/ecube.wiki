@@ -1,6 +1,6 @@
 
 ***
-# How to install and execute the e3
+# How to install and execute the epiphani execution engine (e3)
 [Video](https://youtu.be/49gi-J4xEvo)
 
 ## What will you need:

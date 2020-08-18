@@ -31,7 +31,9 @@ pip install epiphani-ecube`
 
 `
 [DEFAULT]`
+
 `username = <epiphani username>`
+
 `password = <epiphani password>
 `
 

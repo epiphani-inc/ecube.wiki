@@ -32,8 +32,8 @@ pip install epiphani-ecube`
 `
 [DEFAULT]
 username = <epiphani username>
-password = <epiphani password> 
-`
+password = <epiphani password>`
+
 5. Create & Run a connector for this endpoint. 
 `
 e3 runcli --name pawanLaptop`

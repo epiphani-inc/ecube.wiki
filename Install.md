@@ -1,4 +1,5 @@
 # How to install and execute the e3
+[Video](https://youtu.be/49gi-J4xEvo)
 
 ## What will you need:
 1. A place where you can run python commands

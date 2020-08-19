@@ -7,7 +7,7 @@ Create Playbooks with low code. Combine with local scripts. Share with your team
 
 [Video](https://youtu.be/49gi-J4xEvo)
 
-More Videos and Help @ http://epiphani.ai 
+More Videos and Help @ https://epiphani.ai 
 
 You can use this to easily create low code playbooks with local connectors. The connectors can run locally in conjunction with others in the cloud. Your connectors are secure and private only to you. No one else can see them unless you choose to share them. 
 

@@ -3,7 +3,8 @@
 # How to install and execute the epiphani execution engine (e3)
 Create Playbooks with low code. Combine with local scripts. Share with your team on collaboration tools like slack. 
 
-![overview](https://s3-us-west-2.amazonaws.com/epiphani.ai/whiteboard/ecube.png)
+![overview](https://s3-us-west-2.amazonaws.com/epiphani.ai/e3_overview_diagram.png)
+
 
 [Video](https://youtu.be/49gi-J4xEvo)
 

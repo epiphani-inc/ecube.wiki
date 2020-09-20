@@ -38,25 +38,24 @@ pip install epiphani-ecube`
 
 4. Setup config edit ~/.e3.ini and put the following:
 
-`
-[DEFAULT]`
+```
+[DEFAULT]
+username = <epiphani username>
+password = <epiphani password>
+local_install = true <OPTIONAL | Use local installation | Default: false>
+local_install_host = localhost <OPTIONAL | IP/FQDN of local installation | Default: localhost>
+local_install_port = 31050 <OPTIONAL | GraphQL server port number | Default: 31050>
 
-`username = <epiphani username>`
-
-`password = <epiphani password>
-`
+If you set local_install_host or local_install_port, local_install is automatically set to true
+```
 
 5. Create & Run a connector for this endpoint. 
 
-`
-e3 runcli --name pawanLaptop`
+```
+e3 runcli --name pawanLaptop
+```
 
 ## Now you can login to https://alpha.epiphani.ai and create your playbook.
 
 Follow this video:
 [Install & Run e3 with epiphani playbooks](https://youtu.be/49gi-J4xEvo)
-***
-
-***
-
-***
